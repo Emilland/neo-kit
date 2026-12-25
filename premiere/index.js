@@ -1,7 +1,7 @@
 const ppro = require("premierepro");
 const { host } = require("uxp");
 
-const URL = "ws://localhost:47800";
+const APP_URL = "ws://localhost:47800";
 const RETRY = 3000;
 let socket = null;
 
@@ -35,7 +35,7 @@ async function handle(raw) {
 
 function connect() {
   try {
-    socket = new WebSocket(URL);
+    socket = new WebSocket(APP_URL);
   } catch (error) {
     show("status", `Bağlantı xətası: ${error.message}`);
     setTimeout(connect, RETRY);
