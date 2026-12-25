@@ -1,0 +1,6 @@
+* text=auto
+*.cube text
+*.mogrt binary
+*.aep binary
+*.png binary
+*.wav binary

@@ -1,0 +1,4 @@
+body { margin: 0; padding: 16px; background-color: #1d1d1d; color: #ececec; font-size: 13px; }
+.title { margin-bottom: 12px; font-size: 17px; font-weight: 700; color: #ffd21f; }
+#status { margin-bottom: 8px; }
+#project { color: #b4b4b4; }
